@@ -478,6 +478,111 @@
       <use href="#spectacles" transform="translate(122 129)rotate(140)scale(.4)translate(-20 -20)"/>
       <use href="#patch" transform="translate(663 98)rotate(115)scale(.4)translate(-20 -20)"/>
       <use href="#camera" transform="translate(683 817)rotate(-34)scale(.4)translate(-20 -20)"/>
+      <use href="#hint" transform="translate(124 254)rotate(-86)scale(0.92)translate(-20 -20)"/>
+      <use href="#gaze" transform="translate(379 488)rotate(116)scale(0.92)translate(-20 -20)"/>
+      <use href="#go-bowl" transform="translate(337 738)rotate(17)scale(0.92)translate(-20 -20)"/>
+      <use href="#nib" transform="translate(189 564)rotate(150)scale(0.76)translate(-20 -20)"/>
+      <use href="#go-stones" transform="translate(449 237)rotate(-137)scale(0.72)translate(-20 -20)"/>
+      <use href="#feedback" transform="translate(553 648)rotate(-82)scale(0.88)translate(-20 -20)"/>
+      <use href="#exam" transform="translate(275 551)rotate(144)scale(0.71)translate(-20 -20)"/>
+      <use href="#fixation" transform="translate(40 718)rotate(-167)scale(0.85)translate(-20 -20)"/>
+      <use href="#snow-noise" transform="translate(375 224)rotate(173)scale(0.83)translate(-20 -20)"/>
+      <use href="#atom" transform="translate(565 742)rotate(-129)scale(0.83)translate(-20 -20)"/>
+      <use href="#fast-code" transform="translate(914 613)rotate(44)scale(0.70)translate(-20 -20)"/>
+      <use href="#reboot" transform="translate(948 540)rotate(83)scale(0.82)translate(-20 -20)"/>
+      <use href="#drift" transform="translate(368 39)rotate(-76)scale(0.82)translate(-20 -20)"/>
+      <use href="#binoculars" transform="translate(604 59)rotate(29)scale(0.81)translate(-20 -20)"/>
+      <use href="#spectacles" transform="translate(231 321)rotate(-45)scale(0.81)translate(-20 -20)"/>
+      <use href="#speedometer" transform="translate(385 877)rotate(54)scale(0.79)translate(-20 -20)"/>
+      <use href="#speedometer" transform="translate(385 -9)rotate(54)scale(0.79)translate(-20 -20)"/>
+      <use href="#moustache" transform="translate(151 123)rotate(-52)scale(0.81)translate(-20 -20)"/>
+      <use href="#fast-clock" transform="translate(692 250)rotate(28)scale(0.80)translate(-20 -20)"/>
+      <use href="#patch" transform="translate(894 12)rotate(24)scale(0.66)translate(-20 -20)"/>
+      <use href="#patch" transform="translate(894 898)rotate(24)scale(0.66)translate(-20 -20)"/>
+      <use href="#ui-pointer" transform="translate(114 74)rotate(28)scale(0.66)translate(-20 -20)"/>
+      <use href="#tuning" transform="translate(284 652)rotate(-149)scale(0.66)translate(-20 -20)"/>
+      <use href="#cross-reference" transform="translate(302 337)rotate(153)scale(0.79)translate(-20 -20)"/>
+      <use href="#terminal" transform="translate(46 36)rotate(-154)scale(0.66)translate(-20 -20)"/>
+      <use href="#camera" transform="translate(214 836)rotate(-74)scale(0.78)translate(-20 -20)"/>
+      <use href="#open-book" transform="translate(910 64)rotate(111)scale(0.78)translate(-20 -20)"/>
+      <use href="#pawn-explains" transform="translate(207 225)rotate(172)scale(0.78)translate(-20 -20)"/>
+      <use href="#reset" transform="translate(930 858)rotate(-11)scale(0.78)translate(-20 -20)"/>
+      <use href="#funnel" transform="translate(639 621)rotate(129)scale(0.77)translate(-20 -20)"/>
+      <use href="#bottleneck" transform="translate(736 95)rotate(135)scale(0.77)translate(-20 -20)"/>
+      <use href="#grad-cap" transform="translate(313 786)rotate(-173)scale(0.77)translate(-20 -20)"/>
+      <use href="#attraction" transform="translate(412 16)rotate(-106)scale(0.77)translate(-20 -20)"/>
+      <use href="#attraction" transform="translate(412 902)rotate(-106)scale(0.77)translate(-20 -20)"/>
+      <use href="#motion-blur" transform="translate(378 137)rotate(174)scale(0.65)translate(-20 -20)"/>
+      <use href="#find-quote" transform="translate(115 754)rotate(86)scale(0.76)translate(-20 -20)"/>
+      <use href="#helix" transform="translate(975 461)rotate(143)scale(0.64)translate(-20 -20)"/>
+      <use href="#helix" transform="translate(-3 18)rotate(143)scale(0.64)translate(-20 -20)"/>
+      <use href="#helix" transform="translate(-3 904)rotate(143)scale(0.64)translate(-20 -20)"/>
+      <use href="#megaphone" transform="translate(305 20)rotate(-59)scale(0.74)translate(-20 -20)"/>
+      <use href="#aperture" transform="translate(89 510)rotate(62)scale(0.76)translate(-20 -20)"/>
+      <use href="#critique" transform="translate(792 218)rotate(4)scale(0.63)translate(-20 -20)"/>
+      <use href="#queen" transform="translate(629 733)rotate(-52)scale(0.74)translate(-20 -20)"/>
+      <use href="#inscription" transform="translate(496 458)rotate(121)scale(0.74)translate(-20 -20)"/>
+      <use href="#concentration" transform="translate(797 148)rotate(64)scale(0.74)translate(-20 -20)"/>
+      <use href="#corruption" transform="translate(548 178)rotate(145)scale(0.74)translate(-20 -20)"/>
+      <use href="#swap-faces" transform="translate(160 669)rotate(-63)scale(0.74)translate(-20 -20)"/>
+      <use href="#knight" transform="translate(441 800)rotate(-116)scale(0.74)translate(-20 -20)"/>
+      <use href="#uncertainty" transform="translate(794 551)rotate(2)scale(0.74)translate(-20 -20)"/>
+      <use href="#hat" transform="translate(139 406)rotate(-108)scale(0.74)translate(-20 -20)"/>
+      <use href="#bug" transform="translate(583 304)rotate(129)scale(0.74)translate(-20 -20)"/>
+      <use href="#reference" transform="translate(27 652)rotate(45)scale(0.61)translate(-20 -20)"/>
+      <use href="#map-pin" transform="translate(358 454)rotate(-21)scale(0.61)translate(-20 -20)"/>
+      <use href="#advisor" transform="translate(638 103)rotate(177)scale(0.72)translate(-20 -20)"/>
+      <use href="#turbo-chip" transform="translate(531 728)rotate(-57)scale(0.61)translate(-20 -20)"/>
+      <use href="#fast-code" transform="translate(524 845)rotate(178)scale(0.61)translate(-20 -20)"/>
+      <use href="#feedback" transform="translate(699 285)rotate(-114)scale(0.72)translate(-20 -20)"/>
+      <use href="#reference" transform="translate(445 630)rotate(6)scale(0.60)translate(-20 -20)"/>
+      <use href="#binoculars" transform="translate(523 329)rotate(-39)scale(0.71)translate(-20 -20)"/>
+      <use href="#go-bowl" transform="translate(956 286)rotate(-22)scale(0.71)translate(-20 -20)"/>
+      <use href="#tuning" transform="translate(643 247)rotate(-49)scale(0.59)translate(-20 -20)"/>
+      <use href="#swap-faces" transform="translate(802 50)rotate(-52)scale(0.71)translate(-20 -20)"/>
+      <use href="#pawn-explains" transform="translate(69 89)rotate(161)scale(0.70)translate(-20 -20)"/>
+      <use href="#motion-blur" transform="translate(641 181)rotate(161)scale(0.59)translate(-20 -20)"/>
+      <use href="#concentration" transform="translate(361 278)rotate(-4)scale(0.70)translate(-20 -20)"/>
+      <use href="#helix" transform="translate(465 283)rotate(-173)scale(0.59)translate(-20 -20)"/>
+      <use href="#uncertainty" transform="translate(180 324)rotate(77)scale(0.70)translate(-20 -20)"/>
+      <use href="#reboot" transform="translate(56 774)rotate(31)scale(0.70)translate(-20 -20)"/>
+      <use href="#fast-clock" transform="translate(896 571)rotate(-129)scale(0.70)translate(-20 -20)"/>
+      <use href="#bug" transform="translate(504 179)rotate(-41)scale(0.69)translate(-20 -20)"/>
+      <use href="#attraction" transform="translate(836 629)rotate(-168)scale(0.69)translate(-20 -20)"/>
+      <use href="#queen" transform="translate(739 20)rotate(-37)scale(0.69)translate(-20 -20)"/>
+      <use href="#grad-cap" transform="translate(477 819)rotate(15)scale(0.69)translate(-20 -20)"/>
+      <use href="#aperture" transform="translate(286 201)rotate(-25)scale(0.69)translate(-20 -20)"/>
+      <use href="#knight" transform="translate(68 306)rotate(15)scale(0.68)translate(-20 -20)"/>
+      <use href="#funnel" transform="translate(779 346)rotate(-101)scale(0.68)translate(-20 -20)"/>
+      <use href="#gaze" transform="translate(520 72)rotate(64)scale(0.68)translate(-20 -20)"/>
+      <use href="#advisor" transform="translate(48 549)rotate(69)scale(0.68)translate(-20 -20)"/>
+      <use href="#atom" transform="translate(665 647)rotate(-157)scale(0.68)translate(-20 -20)"/>
+      <use href="#reset" transform="translate(168 211)rotate(-49)scale(0.68)translate(-20 -20)"/>
+      <use href="#corruption" transform="translate(691 70)rotate(82)scale(0.68)translate(-20 -20)"/>
+      <use href="#fixation" transform="translate(547 268)rotate(59)scale(0.68)translate(-20 -20)"/>
+      <use href="#drift" transform="translate(873 121)rotate(47)scale(0.68)translate(-20 -20)"/>
+      <use href="#map-pin" transform="translate(468 325)rotate(-146)scale(0.57)translate(-20 -20)"/>
+      <use href="#patch" transform="translate(811 342)rotate(-82)scale(0.57)translate(-20 -20)"/>
+      <use href="#nib" transform="translate(503 651)rotate(91)scale(0.57)translate(-20 -20)"/>
+      <use href="#bottleneck" transform="translate(434 202)rotate(-97)scale(0.67)translate(-20 -20)"/>
+      <use href="#exam" transform="translate(101 858)rotate(81)scale(0.57)translate(-20 -20)"/>
+      <use href="#camera" transform="translate(286 493)rotate(55)scale(0.66)translate(-20 -20)"/>
+      <use href="#critique" transform="translate(583 570)rotate(-169)scale(0.56)translate(-20 -20)"/>
+      <use href="#turbo-chip" transform="translate(46 336)rotate(-15)scale(0.57)translate(-20 -20)"/>
+      <use href="#inscription" transform="translate(210 788)rotate(53)scale(0.66)translate(-20 -20)"/>
+      <use href="#speedometer" transform="translate(115 370)rotate(50)scale(0.66)translate(-20 -20)"/>
+      <use href="#cross-reference" transform="translate(95 728)rotate(105)scale(0.66)translate(-20 -20)"/>
+      <use href="#megaphone" transform="translate(389 328)rotate(-14)scale(0.66)translate(-20 -20)"/>
+      <use href="#go-stones" transform="translate(724 342)rotate(125)scale(0.55)translate(-20 -20)"/>
+      <use href="#hint" transform="translate(884 383)rotate(-111)scale(0.66)translate(-20 -20)"/>
+      <use href="#terminal" transform="translate(335 410)rotate(49)scale(0.55)translate(-20 -20)"/>
+      <use href="#moustache" transform="translate(372 723)rotate(-57)scale(0.66)translate(-20 -20)"/>
+      <use href="#hat" transform="translate(862 559)rotate(-19)scale(0.65)translate(-20 -20)"/>
+      <use href="#open-book" transform="translate(748 386)rotate(-139)scale(0.64)translate(-20 -20)"/>
+      <use href="#spectacles" transform="translate(155 813)rotate(-141)scale(0.65)translate(-20 -20)"/>
+      <use href="#find-quote" transform="translate(200 439)rotate(13)scale(0.65)translate(-20 -20)"/>
+      <use href="#ui-pointer" transform="translate(708 628)rotate(159)scale(0.54)translate(-20 -20)"/>
+      <use href="#snow-noise" transform="translate(193 103)rotate(82)scale(0.64)translate(-20 -20)"/>
     </g>
     <g fill="none" stroke="#000" stroke-width="1.02" stroke-linecap="round" stroke-linejoin="round">
       <path d="M130 496C132 512 131 512 146 504" stroke-dasharray=".3 3.6"/>
@@ -1029,6 +1134,131 @@
       <use href="#ring" transform="translate(40 159)rotate(-142)scale(.63)"/>
       <use href="#plus" transform="translate(315 823)rotate(76)scale(.76)"/>
       <use href="#flecks" transform="translate(266 674)rotate(112)scale(1.26)"/>
+      <use href="#loop" transform="translate(45 457)rotate(-37)scale(1.20)"/>
+      <use href="#loop" transform="translate(77 119)rotate(-14)scale(1.17)"/>
+      <use href="#ring" transform="translate(939 145)rotate(47)scale(1.06)"/>
+      <use href="#plus" transform="translate(100 308)rotate(-113)scale(0.96)"/>
+      <use href="#loop" transform="translate(240 466)rotate(-168)scale(1.37)"/>
+      <use href="#glint" transform="translate(400 784)rotate(-6)scale(1.27)"/>
+      <use href="#loop" transform="translate(657 818)rotate(-31)scale(1.00)"/>
+      <use href="#beads" transform="translate(675 876)rotate(-175)scale(0.91)"/>
+      <use href="#beads" transform="translate(893 676)rotate(161)scale(0.86)"/>
+      <use href="#loop" transform="translate(231 723)rotate(-165)scale(1.07)"/>
+      <use href="#glint" transform="translate(476 0)rotate(47)scale(1.09)"/>
+      <use href="#glint" transform="translate(476 886)rotate(47)scale(1.09)"/>
+      <use href="#beads" transform="translate(905 303)rotate(-104)scale(1.08)"/>
+      <use href="#ring" transform="translate(443 398)rotate(105)scale(1.53)"/>
+      <use href="#flecks" transform="translate(895 721)rotate(80)scale(1.27)"/>
+      <use href="#loop" transform="translate(127 1)rotate(-76)scale(0.97)"/>
+      <use href="#loop" transform="translate(127 887)rotate(-76)scale(0.97)"/>
+      <use href="#glint" transform="translate(83 257)rotate(-158)scale(0.97)"/>
+      <use href="#beads" transform="translate(98 632)rotate(103)scale(0.96)"/>
+      <use href="#spark" transform="translate(162 753)rotate(-103)scale(0.92)"/>
+      <use href="#ring" transform="translate(671 796)rotate(176)scale(0.91)"/>
+      <use href="#spark" transform="translate(920 807)rotate(132)scale(1.13)"/>
+      <use href="#beads" transform="translate(494 91)rotate(-82)scale(0.93)"/>
+      <use href="#plus" transform="translate(570 13)rotate(73)scale(1.50)"/>
+      <use href="#spark" transform="translate(557 398)rotate(-56)scale(1.10)"/>
+      <use href="#plus" transform="translate(0 795)rotate(140)scale(1.42)"/>
+      <use href="#plus" transform="translate(978 352)rotate(140)scale(1.42)"/>
+      <use href="#beads" transform="translate(239 31)rotate(-31)scale(1.50)"/>
+      <use href="#ring" transform="translate(368 187)rotate(-23)scale(1.25)"/>
+      <use href="#loop" transform="translate(956 338)rotate(-50)scale(1.44)"/>
+      <use href="#loop" transform="translate(914 542)rotate(114)scale(1.12)"/>
+      <use href="#spark" transform="translate(635 688)rotate(-67)scale(1.02)"/>
+      <use href="#plus" transform="translate(301 755)rotate(-29)scale(0.97)"/>
+      <use href="#glint" transform="translate(908 777)rotate(141)scale(1.24)"/>
+      <use href="#spark" transform="translate(844 871)rotate(75)scale(1.44)"/>
+      <use href="#beads" transform="translate(708 729)rotate(38)scale(1.32)"/>
+      <use href="#glint" transform="translate(163 483)rotate(-102)scale(1.27)"/>
+      <use href="#flecks" transform="translate(447 115)rotate(-83)scale(1.46)"/>
+      <use href="#loop" transform="translate(629 219)rotate(-106)scale(1.11)"/>
+      <use href="#flecks" transform="translate(246 283)rotate(-76)scale(0.90)"/>
+      <use href="#ring" transform="translate(311 443)rotate(29)scale(1.36)"/>
+      <use href="#glint" transform="translate(790 497)rotate(-63)scale(1.13)"/>
+      <use href="#loop" transform="translate(322 558)rotate(67)scale(1.28)"/>
+      <use href="#flecks" transform="translate(868 835)rotate(125)scale(0.85)"/>
+      <use href="#beads" transform="translate(557 863)rotate(121)scale(1.08)"/>
+      <use href="#spark" transform="translate(968 247)rotate(140)scale(1.36)"/>
+      <use href="#loop" transform="translate(263 583)rotate(-166)scale(1.41)"/>
+      <use href="#loop" transform="translate(603 682)rotate(36)scale(1.41)"/>
+      <use href="#flecks" transform="translate(977 115)rotate(-109)scale(1.09)"/>
+      <use href="#flecks" transform="translate(-1 558)rotate(-109)scale(1.09)"/>
+      <use href="#spark" transform="translate(877 460)rotate(-165)scale(0.92)"/>
+      <use href="#glint" transform="translate(939 670)rotate(111)scale(0.85)"/>
+      <use href="#spark" transform="translate(231 179)rotate(-87)scale(1.02)"/>
+      <use href="#spark" transform="translate(775 398)rotate(49)scale(1.53)"/>
+      <use href="#plus" transform="translate(541 498)rotate(-121)scale(0.91)"/>
+      <use href="#ring" transform="translate(836 729)rotate(17)scale(1.32)"/>
+      <use href="#loop" transform="translate(76 186)rotate(133)scale(1.39)"/>
+      <use href="#loop" transform="translate(37 261)rotate(68)scale(1.14)"/>
+      <use href="#loop" transform="translate(212 371)rotate(-112)scale(1.39)"/>
+      <use href="#loop" transform="translate(162 611)rotate(-71)scale(1.15)"/>
+      <use href="#ring" transform="translate(77 796)rotate(-141)scale(1.38)"/>
+      <use href="#ring" transform="translate(277 829)rotate(-102)scale(1.43)"/>
+      <use href="#beads" transform="translate(615 527)rotate(64)scale(1.41)"/>
+      <use href="#beads" transform="translate(124 105)rotate(119)scale(1.38)"/>
+      <use href="#beads" transform="translate(635 403)rotate(-99)scale(1.23)"/>
+      <use href="#ring" transform="translate(819 241)rotate(50)scale(0.86)"/>
+      <use href="#ring" transform="translate(359 334)rotate(-70)scale(1.12)"/>
+      <use href="#beads" transform="translate(972 811)rotate(144)scale(1.50)"/>
+      <use href="#beads" transform="translate(-6 368)rotate(144)scale(1.50)"/>
+      <use href="#ring" transform="translate(965 871)rotate(89)scale(1.14)"/>
+      <use href="#ring" transform="translate(850 487)rotate(-32)scale(1.54)"/>
+      <use href="#plus" transform="translate(668 493)rotate(31)scale(0.91)"/>
+      <use href="#glint" transform="translate(31 791)rotate(141)scale(1.07)"/>
+      <use href="#plus" transform="translate(449 37)rotate(15)scale(1.46)"/>
+      <use href="#spark" transform="translate(495 138)rotate(-2)scale(1.35)"/>
+      <use href="#flecks" transform="translate(836 359)rotate(5)scale(1.11)"/>
+      <use href="#loop" transform="translate(917 364)rotate(-7)scale(1.36)"/>
+      <use href="#plus" transform="translate(112 462)rotate(8)scale(0.91)"/>
+      <use href="#spark" transform="translate(369 654)rotate(-54)scale(1.14)"/>
+      <use href="#ring" transform="translate(347 822)rotate(3)scale(1.05)"/>
+      <use href="#plus" transform="translate(25 219)rotate(-130)scale(0.96)"/>
+      <use href="#glint" transform="translate(850 406)rotate(128)scale(1.11)"/>
+      <use href="#spark" transform="translate(270 695)rotate(-44)scale(1.33)"/>
+      <use href="#beads" transform="translate(298 876)rotate(113)scale(1.10)"/>
+      <use href="#ring" transform="translate(431 151)rotate(-20)scale(1.18)"/>
+      <use href="#flecks" transform="translate(55 605)rotate(163)scale(1.47)"/>
+      <use href="#loop" transform="translate(772 842)rotate(150)scale(0.86)"/>
+      <use href="#beads" transform="translate(522 118)rotate(81)scale(1.30)"/>
+      <use href="#beads" transform="translate(970 145)rotate(156)scale(1.20)"/>
+      <use href="#ring" transform="translate(921 271)rotate(158)scale(1.16)"/>
+      <use href="#glint" transform="translate(615 300)rotate(54)scale(0.93)"/>
+      <use href="#beads" transform="translate(750 515)rotate(121)scale(1.37)"/>
+      <use href="#spark" transform="translate(719 530)rotate(83)scale(1.48)"/>
+      <use href="#flecks" transform="translate(636 771)rotate(-29)scale(1.29)"/>
+      <use href="#flecks" transform="translate(561 77)rotate(69)scale(0.98)"/>
+      <use href="#spark" transform="translate(677 116)rotate(-156)scale(1.46)"/>
+      <use href="#spark" transform="translate(464 167)rotate(66)scale(0.98)"/>
+      <use href="#glint" transform="translate(208 193)rotate(-13)scale(0.95)"/>
+      <use href="#loop" transform="translate(843 198)rotate(146)scale(0.99)"/>
+      <use href="#beads" transform="translate(490 261)rotate(-142)scale(1.31)"/>
+      <use href="#ring" transform="translate(433 343)rotate(58)scale(0.99)"/>
+      <use href="#spark" transform="translate(170 439)rotate(115)scale(1.01)"/>
+      <use href="#loop" transform="translate(964 604)rotate(-95)scale(1.32)"/>
+      <use href="#beads" transform="translate(321 614)rotate(115)scale(0.89)"/>
+      <use href="#ring" transform="translate(368 625)rotate(-146)scale(1.00)"/>
+      <use href="#flecks" transform="translate(867 790)rotate(5)scale(1.04)"/>
+      <use href="#flecks" transform="translate(582 842)rotate(92)scale(1.50)"/>
+      <use href="#glint" transform="translate(700 831)rotate(-44)scale(1.07)"/>
+      <use href="#loop" transform="translate(581 138)rotate(83)scale(1.31)"/>
+      <use href="#glint" transform="translate(656 301)rotate(-178)scale(1.12)"/>
+      <use href="#plus" transform="translate(922 312)rotate(-120)scale(1.34)"/>
+      <use href="#beads" transform="translate(561 361)rotate(74)scale(1.52)"/>
+      <use href="#plus" transform="translate(708 367)rotate(146)scale(1.16)"/>
+      <use href="#flecks" transform="translate(142 578)rotate(0)scale(1.46)"/>
+      <use href="#loop" transform="translate(887 297)rotate(-9)scale(1.04)"/>
+      <use href="#plus" transform="translate(678 427)rotate(-174)scale(0.86)"/>
+      <use href="#plus" transform="translate(546 450)rotate(129)scale(1.43)"/>
+      <use href="#beads" transform="translate(642 567)rotate(-42)scale(1.41)"/>
+      <use href="#flecks" transform="translate(862 725)rotate(120)scale(1.36)"/>
+      <use href="#plus" transform="translate(929 168)rotate(168)scale(0.91)"/>
+      <use href="#flecks" transform="translate(762 811)rotate(-90)scale(1.36)"/>
+      <use href="#ring" transform="translate(416 839)rotate(-39)scale(1.09)"/>
+      <use href="#ring" transform="translate(894 91)rotate(64)scale(1.04)"/>
+      <use href="#glint" transform="translate(364 822)rotate(-100)scale(1.04)"/>
+      <use href="#glint" transform="translate(53 669)rotate(175)scale(0.91)"/>
     </g>
   </g>
   <use href="#tile" x="978" y="-443"/>
