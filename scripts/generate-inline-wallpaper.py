@@ -8,8 +8,8 @@ from urllib.parse import quote
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "assets/chess-wallpaper.svg"
-OUTPUT = ROOT / "_includes/head/chess-wallpaper-inline.css"
+SOURCE = ROOT / "assets/research-wallpaper.svg"
+OUTPUT = ROOT / "_includes/head/research-wallpaper-inline.css"
 SVG_NAMESPACE = "http://www.w3.org/2000/svg"
 
 
@@ -30,9 +30,9 @@ def render() -> str:
     compact_svg = ET.tostring(svg, encoding="unicode", short_empty_elements=True)
     encoded_svg = quote(compact_svg, safe="/:=,.-_")
     return (
-        "/* Generated from assets/chess-wallpaper.svg; regenerate with "
+        "/* Generated from assets/research-wallpaper.svg; regenerate with "
         "python3 scripts/generate-inline-wallpaper.py. */\n"
-        f'--chess-wallpaper: url("data:image/svg+xml,{encoded_svg}");\n'
+        f'--research-wallpaper: url("data:image/svg+xml,{encoded_svg}");\n'
     )
 
 
