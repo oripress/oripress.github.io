@@ -209,17 +209,14 @@ footer {
     box-shadow: none !important;
 }
 
-/* publication styling */
-:root {
-    {% include head/research-wallpaper-inline.css %}
-}
-
 html {
     background: #ececea;
 }
 
 body {
     background: #ececea;
+    /* Keep the top margin of #main inside the body while the page loads. */
+    display: flow-root;
     isolation: isolate;
     position: relative;
     min-height: 100vh;
@@ -232,6 +229,7 @@ body::before {
     content: "";
     position: fixed;
     inset: 0;
+    --research-wallpaper: url("{{ '/assets/research-wallpaper.svg' | relative_url }}");
     background: #6f8563;
     -webkit-mask: var(--research-wallpaper) repeat 0 0 / 1780px auto;
     mask: var(--research-wallpaper) repeat 0 0 / 1780px auto;
